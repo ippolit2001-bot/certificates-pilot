@@ -1,0 +1,646 @@
+{
+  "library": "Themes / Reactor",
+  "collectionKey": "8fcdf71d7d5a208d2828b8f130d64ece3e13a9f0",
+  "mode": "global-light",
+  "modeId": "1:8",
+  "exportedAt": "2026-12-03",
+  "tokens": [
+    {
+      "id": "VariableID:32611afa52164317e666d87f0dcc730f20f06c9a/3936:309",
+      "name": "Reactor/accent",
+      "cssVariable": "--reactor-accent",
+      "value": {
+        "r": 0.3176470696926117,
+        "g": 0.1764705926179886,
+        "b": 0.658823549747467,
+        "a": 1
+      },
+      "cssValue": "#512da8"
+    },
+    {
+      "id": "VariableID:35517fb18e53645541c26201dbc6505e0dc55a07/3936:370",
+      "name": "Reactor/accent-dark",
+      "cssVariable": "--reactor-accent-dark",
+      "value": {
+        "r": 0.2705882489681244,
+        "g": 0.15294118225574493,
+        "b": 0.6274510025978088,
+        "a": 1
+      },
+      "cssValue": "#4527a0"
+    },
+    {
+      "id": "VariableID:2165ed4c2b2e4b46e978ca8be8f423fe117b97ac/3936:348",
+      "name": "Reactor/accent-focus",
+      "cssVariable": "--reactor-accent-focus",
+      "value": {
+        "r": 0.5843137502670288,
+        "g": 0.4588235318660736,
+        "b": 0.8039215803146362,
+        "a": 1
+      },
+      "cssValue": "#9575cd"
+    },
+    {
+      "id": "VariableID:bc9ad2fd9165c1e94143509020c6bd3c7c2461a5/3936:351",
+      "name": "Reactor/accent-hover",
+      "cssVariable": "--reactor-accent-hover",
+      "value": {
+        "r": 0.40392157435417175,
+        "g": 0.22745098173618317,
+        "b": 0.7176470756530762,
+        "a": 1
+      },
+      "cssValue": "#673ab7"
+    },
+    {
+      "id": "VariableID:c10a492d37a760a1a8012c1bf44c19098cd72e36/3936:356",
+      "name": "Reactor/accent-light",
+      "cssVariable": "--reactor-accent-light",
+      "value": {
+        "r": 0.929411768913269,
+        "g": 0.9058823585510254,
+        "b": 0.9647058844566345,
+        "a": 1
+      },
+      "cssValue": "#ede7f6"
+    },
+    {
+      "id": "VariableID:51b9175e37b8ed1121dfdb3408e913937cc584fd/3936:341",
+      "name": "Reactor/foreground",
+      "cssVariable": "--reactor-foreground",
+      "value": {
+        "r": 0.25882354378700256,
+        "g": 0.25882354378700256,
+        "b": 0.25882354378700256,
+        "a": 1
+      },
+      "cssValue": "#424242"
+    },
+    {
+      "id": "VariableID:a3c210c8953da37fd202813c0fd552cd39a087a5/3936:290",
+      "name": "Reactor/foreground-inverse",
+      "cssVariable": "--reactor-foreground-inverse",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "cssValue": "#ffffff"
+    },
+    {
+      "id": "VariableID:2df063050e6ed3ceeab230bbbe006a67a5ea1423/3936:322",
+      "name": "Reactor/background",
+      "cssVariable": "--reactor-background",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.9803921580314636,
+        "b": 0.9803921580314636,
+        "a": 1
+      },
+      "cssValue": "#fafafa"
+    },
+    {
+      "id": "VariableID:7d151d6e7263757608a4fabd2c005d23a58ea201/3936:325",
+      "name": "Reactor/background-secondary",
+      "cssVariable": "--reactor-background-secondary",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "cssValue": "#ffffff"
+    },
+    {
+      "id": "VariableID:da0388147083b8ca0556e89afe789818c011e73d/3936:331",
+      "name": "Reactor/background-inverse",
+      "cssVariable": "--reactor-background-inverse",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 1
+      },
+      "cssValue": "#000000"
+    },
+    {
+      "id": "VariableID:c4ba9e94750c866987d96316beeb29b94cf9d371/3936:380",
+      "name": "Reactor/background-disabled",
+      "cssVariable": "--reactor-background-disabled",
+      "value": {
+        "r": 0.9333333373069763,
+        "g": 0.9333333373069763,
+        "b": 0.9333333373069763,
+        "a": 1
+      },
+      "cssValue": "#eeeeee"
+    },
+    {
+      "id": "VariableID:6bd142bf90a8eefc529ceab8a71bcb5fe01ffe1b/3936:305",
+      "name": "Reactor/border",
+      "cssVariable": "--reactor-border",
+      "value": {
+        "r": 0.8784313797950745,
+        "g": 0.8784313797950745,
+        "b": 0.8784313797950745,
+        "a": 1
+      },
+      "cssValue": "#e0e0e0"
+    },
+    {
+      "id": "VariableID:8b77fb9327a72794945ae1944fac5e4dbf933a19/3936:300",
+      "name": "Reactor/border-input",
+      "cssVariable": "--reactor-border-input",
+      "value": {
+        "r": 0.7411764860153198,
+        "g": 0.7411764860153198,
+        "b": 0.7411764860153198,
+        "a": 1
+      },
+      "cssValue": "#bdbdbd"
+    },
+    {
+      "id": "VariableID:4c9cffb0083e0cad64fe9c8952c3cab002c7f3b6/3936:326",
+      "name": "Reactor/disabled",
+      "cssVariable": "--reactor-disabled",
+      "value": {
+        "r": 0.7411764860153198,
+        "g": 0.7411764860153198,
+        "b": 0.7411764860153198,
+        "a": 1
+      },
+      "cssValue": "#bdbdbd"
+    },
+    {
+      "id": "VariableID:8c9e06939e0dbcab5e0bc111f2f845581099a563/3936:301",
+      "name": "Reactor/shadow",
+      "cssVariable": "--reactor-shadow",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 1
+      },
+      "cssValue": "#000000"
+    },
+    {
+      "id": "VariableID:df16f98276fa19c3b8e72596dd1191f6f4bee3ad/3936:313",
+      "name": "Reactor/Semantic/info",
+      "cssVariable": "--reactor-semantic-info",
+      "value": {
+        "r": 0.12941177189350128,
+        "g": 0.5882353186607361,
+        "b": 0.9529411792755127,
+        "a": 1
+      },
+      "cssValue": "#2196f3"
+    },
+    {
+      "id": "VariableID:4a0d23141b1d17f68f6400396037c13f01b81167/4189:1",
+      "name": "Reactor/Semantic/info-semilight",
+      "cssVariable": "--reactor-semantic-info-semilight",
+      "value": {
+        "r": 0.7333333492279053,
+        "g": 0.8705882430076599,
+        "b": 0.9843137264251709,
+        "a": 1
+      },
+      "cssValue": "#bbdefb"
+    },
+    {
+      "id": "VariableID:0d623302b0431e0e02c7222ca1214914a3c455c1/4189:2",
+      "name": "Reactor/Semantic/info-light",
+      "cssVariable": "--reactor-semantic-info-light",
+      "value": {
+        "r": 0.8901960849761963,
+        "g": 0.9490196108818054,
+        "b": 0.9921568632125854,
+        "a": 1
+      },
+      "cssValue": "#e3f2fd"
+    },
+    {
+      "id": "VariableID:1f8e329feb80d246dcdf58c2e679eb40ff4833cb/3936:307",
+      "name": "Reactor/Semantic/warning",
+      "cssVariable": "--reactor-semantic-warning",
+      "value": {
+        "r": 1,
+        "g": 0.7568627595901489,
+        "b": 0.027450980618596077,
+        "a": 1
+      },
+      "cssValue": "#ffc107"
+    },
+    {
+      "id": "VariableID:9823539aeba6b47a6c52ce65e8986a8b55cb69ca/4189:3",
+      "name": "Reactor/Semantic/warning-semilight",
+      "cssVariable": "--reactor-semantic-warning-semilight",
+      "value": {
+        "r": 1,
+        "g": 0.9254902005195618,
+        "b": 0.7019608020782471,
+        "a": 1
+      },
+      "cssValue": "#ffecb3"
+    },
+    {
+      "id": "VariableID:e1c0a875f41651350282ac595477d52dbd96fe91/4189:4",
+      "name": "Reactor/Semantic/warning-light",
+      "cssVariable": "--reactor-semantic-warning-light",
+      "value": {
+        "r": 1,
+        "g": 0.9725490212440491,
+        "b": 0.8823529481887817,
+        "a": 1
+      },
+      "cssValue": "#fff8e1"
+    },
+    {
+      "id": "VariableID:35eacef3ae90f79ea5e7b535587dd222ddf83401/3936:347",
+      "name": "Reactor/Semantic/danger",
+      "cssVariable": "--reactor-semantic-danger",
+      "value": {
+        "r": 0.9725490212440491,
+        "g": 0.33725491166114807,
+        "b": 0.06666667014360428,
+        "a": 1
+      },
+      "cssValue": "#f85611"
+    },
+    {
+      "id": "VariableID:573eba03fca88bfef834d722c94a1337e73171c5/4189:5",
+      "name": "Reactor/Semantic/danger-semilight",
+      "cssVariable": "--reactor-semantic-danger-semilight",
+      "value": {
+        "r": 0.9921568632125854,
+        "g": 0.7960784435272217,
+        "b": 0.7254902124404907,
+        "a": 1
+      },
+      "cssValue": "#fdcbb9"
+    },
+    {
+      "id": "VariableID:a8b66573bfe8e08b17172c350bfba42e21aa7ed6/4189:6",
+      "name": "Reactor/Semantic/danger-light",
+      "cssVariable": "--reactor-semantic-danger-light",
+      "value": {
+        "r": 0.9843137264251709,
+        "g": 0.9137254953384399,
+        "b": 0.9019607901573181,
+        "a": 1
+      },
+      "cssValue": "#fbe9e6"
+    },
+    {
+      "id": "VariableID:0343c651da2dbcf9a39deccdfd0309af2fbd1fbf/3936:304",
+      "name": "Reactor/Semantic/success",
+      "cssVariable": "--reactor-semantic-success",
+      "value": {
+        "r": 0,
+        "g": 0.5882353186607361,
+        "b": 0.5333333611488342,
+        "a": 1
+      },
+      "cssValue": "#009688"
+    },
+    {
+      "id": "VariableID:a344a696701967323ca7c9df544acc9fdf4b3bf6/4189:7",
+      "name": "Reactor/Semantic/success-semilight",
+      "cssVariable": "--reactor-semantic-success-semilight",
+      "value": {
+        "r": 0.6980392336845398,
+        "g": 0.8745098114013672,
+        "b": 0.8588235378265381,
+        "a": 1
+      },
+      "cssValue": "#b2dfdb"
+    },
+    {
+      "id": "VariableID:6f1e3f8c1f6ab0ab63d88262c0b591b2e024420c/4189:8",
+      "name": "Reactor/Semantic/success-light",
+      "cssVariable": "--reactor-semantic-success-light",
+      "value": {
+        "r": 0.8784313797950745,
+        "g": 0.9490196108818054,
+        "b": 0.9450980424880981,
+        "a": 1
+      },
+      "cssValue": "#e0f2f1"
+    },
+    {
+      "id": "VariableID:ab55fce19274a3fc8d311e1ceb84f456601a39a0/3936:295",
+      "name": "Reactor/Semantic/neutral",
+      "cssVariable": "--reactor-semantic-neutral",
+      "value": {
+        "r": 0.6196078658103943,
+        "g": 0.6196078658103943,
+        "b": 0.6196078658103943,
+        "a": 1
+      },
+      "cssValue": "#9e9e9e"
+    },
+    {
+      "id": "VariableID:f2121dd7e80fec2c8d37f5219d234469dfc164f2/4189:9",
+      "name": "Reactor/Semantic/neutral-semilight",
+      "cssVariable": "--reactor-semantic-neutral-semilight",
+      "value": {
+        "r": 0.8784313797950745,
+        "g": 0.8784313797950745,
+        "b": 0.8784313797950745,
+        "a": 1
+      },
+      "cssValue": "#e0e0e0"
+    },
+    {
+      "id": "VariableID:89fae434faea054eef690d2e8bb232c3ccebe683/4169:35",
+      "name": "Reactor/Semantic/neutral-hover",
+      "cssVariable": "--reactor-semantic-neutral-hover",
+      "value": {
+        "r": 0.7411764860153198,
+        "g": 0.7411764860153198,
+        "b": 0.7411764860153198,
+        "a": 1
+      },
+      "cssValue": "#bdbdbd"
+    },
+    {
+      "id": "VariableID:c7b0a82573723c7177d9dc5a061b14d6119cb7e4/4209:4",
+      "name": "Reactor/focus-outlining",
+      "cssVariable": "--reactor-focus-outlining",
+      "value": {
+        "r": 0.5843137502670288,
+        "g": 0.4588235318660736,
+        "b": 0.8039215803146362,
+        "a": 1
+      },
+      "cssValue": "#9575cd"
+    },
+    {
+      "id": "VariableID:99cf9355b6c70037b430a39325b75d7ec58bf3ab/3936:364",
+      "name": "Reactor/Spacing/spacing-block",
+      "cssVariable": "--reactor-spacing-spacing-block",
+      "value": 32,
+      "cssValue": "32px"
+    },
+    {
+      "id": "VariableID:50ada2ab83b38f055f72298d2b5ca444f30d9bd9/3936:373",
+      "name": "Reactor/Corner radius/radius-button",
+      "cssVariable": "--reactor-corner-radius-radius-button",
+      "value": 20,
+      "cssValue": "20px"
+    },
+    {
+      "id": "VariableID:c31c0d2026210203e2aaa288e80595fd0927744e/3936:330",
+      "name": "Reactor/Corner radius/radius-tile",
+      "cssVariable": "--reactor-corner-radius-radius-tile",
+      "value": 0,
+      "cssValue": "0px"
+    },
+    {
+      "id": "VariableID:67085ed21c12ce205a844b95d9d88c814b376c1c/3936:360",
+      "name": "Reactor/Corner radius/radius-checkbox",
+      "cssVariable": "--reactor-corner-radius-radius-checkbox",
+      "value": 6,
+      "cssValue": "6px"
+    },
+    {
+      "id": "VariableID:f53a6039ebadd63cf5e6a1a1133ffb4f9c094863/3936:315",
+      "name": "Reactor/Corner radius/radius-field",
+      "cssVariable": "--reactor-corner-radius-radius-field",
+      "value": 8,
+      "cssValue": "8px"
+    },
+    {
+      "id": "VariableID:04f60b8268580540852bed27484f3b0e63a0d531/3936:359",
+      "name": "Reactor/Spacing/spacing-group",
+      "cssVariable": "--reactor-spacing-spacing-group",
+      "value": 24,
+      "cssValue": "24px"
+    },
+    {
+      "id": "VariableID:f1168fa5d822fc04a86f05edff941d6629c1f420/3936:352",
+      "name": "Reactor/Spacing/spacing-control",
+      "cssVariable": "--reactor-spacing-spacing-control",
+      "value": 16,
+      "cssValue": "16px"
+    },
+    {
+      "id": "VariableID:4f6a5745d862cbf89aa0a2f271389a474d2a1602/3936:372",
+      "name": "Reactor/Spacing/spacing-element",
+      "cssVariable": "--reactor-spacing-spacing-element",
+      "value": 8,
+      "cssValue": "8px"
+    },
+    {
+      "id": "VariableID:a45ae79bf813dc44e60d0018bd4e27cd5c716aab/3936:345",
+      "name": "Reactor/Spacing/spacing-element-sm",
+      "cssVariable": "--reactor-spacing-spacing-element-sm",
+      "value": 4,
+      "cssValue": "4px"
+    },
+    {
+      "id": "VariableID:89e42e5878cce86e773630d91e14a06370153ec5/3936:382",
+      "name": "Scaffold/scaffold-level-1-background",
+      "cssVariable": "--scaffold-scaffold-level-1-background",
+      "value": {
+        "r": 0.9607843160629272,
+        "g": 0.9607843160629272,
+        "b": 0.9607843160629272,
+        "a": 1
+      },
+      "cssValue": "#f5f5f5"
+    },
+    {
+      "id": "VariableID:251de6a56db0447ab1d70819005624719fcf48b9/3936:319",
+      "name": "Scaffold/scaffold-level-2-background",
+      "cssVariable": "--scaffold-scaffold-level-2-background",
+      "value": {
+        "r": 0.9333333373069763,
+        "g": 0.9333333373069763,
+        "b": 0.9333333373069763,
+        "a": 1
+      },
+      "cssValue": "#eeeeee"
+    },
+    {
+      "id": "VariableID:9f934f2958452549495ea62cbcf3605556ee951e/3936:367",
+      "name": "Scaffold/scaffold-level-3-background",
+      "cssVariable": "--scaffold-scaffold-level-3-background",
+      "value": {
+        "r": 0.8784313797950745,
+        "g": 0.8784313797950745,
+        "b": 0.8784313797950745,
+        "a": 1
+      },
+      "cssValue": "#e0e0e0"
+    },
+    {
+      "id": "VariableID:12518b15ee69067a811663bad3117676f487f33d/3936:365",
+      "name": "Scaffold/scaffold-hover-background",
+      "cssVariable": "--scaffold-scaffold-hover-background",
+      "value": {
+        "r": 0.8196078538894653,
+        "g": 0.7686274647712708,
+        "b": 0.9137254953384399,
+        "a": 1
+      },
+      "cssValue": "#d1c4e9"
+    },
+    {
+      "id": "VariableID:3fd498d1104cdeeac01c316d57dbc2051112af7d/3936:378",
+      "name": "Scaffold/scaffold-selected-background",
+      "cssVariable": "--scaffold-scaffold-selected-background",
+      "value": {
+        "r": 0.5843137502670288,
+        "g": 0.4588235318660736,
+        "b": 0.8039215803146362,
+        "a": 1
+      },
+      "cssValue": "#9575cd"
+    },
+    {
+      "id": "VariableID:c6cb347934e3acde19cdc54c4e5f7d3246cede6e/3936:334",
+      "name": "Scaffold/scaffold-separator",
+      "cssVariable": "--scaffold-scaffold-separator",
+      "value": {
+        "r": 0.9607843160629272,
+        "g": 0.9607843160629272,
+        "b": 0.9607843160629272,
+        "a": 1
+      },
+      "cssValue": "#f5f5f5"
+    },
+    {
+      "id": "VariableID:453d68c9ffcc4c6102669e8257c9d62bf55dccd1/3936:344",
+      "name": "Scaffold/scaffold-light-foreground",
+      "cssVariable": "--scaffold-scaffold-light-foreground",
+      "value": {
+        "r": 0.25882354378700256,
+        "g": 0.25882354378700256,
+        "b": 0.25882354378700256,
+        "a": 1
+      },
+      "cssValue": "#424242"
+    },
+    {
+      "id": "VariableID:ce5be19bf1324f284067d3b5742149e80d3d6d56/3936:361",
+      "name": "Scaffold/scaffold-primary",
+      "cssVariable": "--scaffold-scaffold-primary",
+      "value": {
+        "r": 0.4941176474094391,
+        "g": 0.34117648005485535,
+        "b": 0.7607843279838562,
+        "a": 1
+      },
+      "cssValue": "#7e57c2"
+    },
+    {
+      "id": "VariableID:bc2745bb859dbf3ee4772056dbe3bc5abcc4907e/3936:340",
+      "name": "Scaffold/scaffold-primary-foreground",
+      "cssVariable": "--scaffold-scaffold-primary-foreground",
+      "value": {
+        "r": 0.25882354378700256,
+        "g": 0.25882354378700256,
+        "b": 0.25882354378700256,
+        "a": 1
+      },
+      "cssValue": "#424242"
+    },
+    {
+      "id": "VariableID:cddedd45f695c3d0eac3add42ba9ba3b56b8bced/3936:337",
+      "name": "Scaffold/scaffold-icon-menu",
+      "cssVariable": "--scaffold-scaffold-icon-menu",
+      "value": {
+        "r": 0.5843137502670288,
+        "g": 0.4588235318660736,
+        "b": 0.8039215803146362,
+        "a": 1
+      },
+      "cssValue": "#9575cd"
+    },
+    {
+      "id": "VariableID:0f0a38dacbb38af4481abd4ecf94f2fecc179280/3936:376",
+      "name": "Scaffold/scaffold-footer-background",
+      "cssVariable": "--scaffold-scaffold-footer-background",
+      "value": {
+        "r": 0.929411768913269,
+        "g": 0.9058823585510254,
+        "b": 0.9647058844566345,
+        "a": 1
+      },
+      "cssValue": "#ede7f6"
+    },
+    {
+      "id": "VariableID:2938c3a40451d57f4a276cf204425d4e4dc1b623/3936:346",
+      "name": "Scaffold/scaffold-footer-text",
+      "cssVariable": "--scaffold-scaffold-footer-text",
+      "value": {
+        "r": 0.1921568661928177,
+        "g": 0.10588235408067703,
+        "b": 0.572549045085907,
+        "a": 1
+      },
+      "cssValue": "#311b92"
+    },
+    {
+      "id": "VariableID:eb92f6e14d1615dc2f172c66af9299a4b5e84808/3936:323",
+      "name": "Scaffold/User menu/scaffold-usermenu-normal",
+      "cssVariable": "--scaffold-user-menu-scaffold-usermenu-normal",
+      "value": {
+        "r": 0.929411768913269,
+        "g": 0.9058823585510254,
+        "b": 0.9647058844566345,
+        "a": 1
+      },
+      "cssValue": "#ede7f6"
+    },
+    {
+      "id": "VariableID:f5275199d02f91a8f42252ff7cd9b7054ac93f45/3936:310",
+      "name": "Scaffold/Knowledge button/scaffold-knowledge-normal",
+      "cssVariable": "--scaffold-knowledge-button-scaffold-knowledge-normal",
+      "value": {
+        "r": 0.5843137502670288,
+        "g": 0.4588235318660736,
+        "b": 0.8039215803146362,
+        "a": 1
+      },
+      "cssValue": "#9575cd"
+    },
+    {
+      "id": "VariableID:a44d82608d19b291abc0c83fa99e06d09556484e/4201:9",
+      "name": "_fader",
+      "cssVariable": "--_fader",
+      "value": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 0.6000000238418579
+      },
+      "cssValue": "rgba(0,0,0,0.6)"
+    },
+    {
+      "id": "VariableID:8c37ba07c15de6c121842302f1f2c9031b68ef0d/3936:336",
+      "name": "Reactor/Corner radius/radius-badge",
+      "cssVariable": "--reactor-corner-radius-radius-badge",
+      "value": 8,
+      "cssValue": "8px"
+    },
+    {
+      "id": "VariableID:851d1114ce461cec84e755d13c31a89a19ed1e14/3936:311",
+      "name": "Reactor/Corner radius/radius-tag",
+      "cssVariable": "--reactor-corner-radius-radius-tag",
+      "value": 2,
+      "cssValue": "2px"
+    },
+    {
+      "id": "VariableID:687e3c3cebb54bebc93c01f7e42be335e92d2253/3936:354",
+      "name": "Reactor/Corner radius/radius-uploader-action",
+      "cssVariable": "--reactor-corner-radius-radius-uploader-action",
+      "value": 8,
+      "cssValue": "8px"
+    }
+  ],
+  "inspectedInFile": "Kqoil4GZ8fwCxQPgYLXYyj"
+}

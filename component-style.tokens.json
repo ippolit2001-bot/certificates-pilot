@@ -1,0 +1,14 @@
+{
+  "source": "Previously read Reactor Button AL in Figma, node I1467:8525;12734:13030",
+  "note": "These are measured component values, separate from generic Reactor theme primitives. Further live Figma lookup returned HTTP 403.",
+  "button": {
+    "normalBackground": {"value":"#5e35b1","variableId":"VariableID:eff17ec70e2bbd2ed22e397f5274fd67358a7241/371:180"},
+    "radius": {"value":400,"variableId":"VariableID:c4894ebaf65be3ed76164b3a352b79133767a883/376:493"},
+    "paddingX": {"value":8,"variableId":"VariableID:d393c48de52e80402208047d315799a2422f790c/376:437"},
+    "paddingY": {"value":8,"variableId":"VariableID:9565c3b55db6360306dd2d7ef3de5690d1a97118/376:439"},
+    "gap": {"value":4,"variableId":"VariableID:8cf8912d26ee05c7660fbc679b29d2c1a4965f8a/376:523"},
+    "height":36
+  },
+  "fonts":{"Open Sans":{"weightMin":300,"weightMax":800,"widthMin":75,"widthMax":100},"Roboto Condensed":{"weightMin":100,"weightMax":900}},
+  "layout":{"label":224,"settingsGap":24,"groupGap":16,"contextGap":8,"smallGap":4}
+}
