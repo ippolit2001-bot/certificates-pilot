@@ -1,1 +1,9 @@
-{"name":"certificates-pilot-prototype","private":true,"type":"module","scripts":{"dev":"node server.mjs","test":"node --test domain.test.mjs"}}
+{
+  "name": "certificates-pilot-prototype",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test domain.test.mjs color-picker.test.mjs combobox.test.mjs"
+  }
+}

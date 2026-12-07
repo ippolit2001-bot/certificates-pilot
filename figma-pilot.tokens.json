@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.07.3",
+  "version": "2026.12.07.4",
   "mode": "global-light",
   "field": {
     "Lg": 520,
@@ -49,5 +49,30 @@
     "fontSize": 14,
     "lineHeight": 20,
     "radiusToken": "Reactor/Corner radius/radius-tile"
+  },
+  "colorPicker": {
+    "componentKey": "157a155ee0c346f9cdac69318c1ac93b745aa747",
+    "width": 616,
+    "height": 296,
+    "padding": 16,
+    "colorAreaSize": 264,
+    "hueWidth": 16,
+    "fieldWidth": 256,
+    "channelWidth": 80,
+    "triggerWidth": 80,
+    "triggerHeight": 36
+  },
+  "combobox": {
+    "componentKey": "ab4c37c4b32c48dc8682150567814e902dd7317e",
+    "pattern": "Select",
+    "height": 36,
+    "selectDropComponentKey": "88121d6fcd96cecea03d1996311cb71f7d3fe134",
+    "types": [
+      "Single",
+      "Multi"
+    ],
+    "optionHeight": 36,
+    "optionPaddingInline": 16,
+    "optionGap": 8
   }
 }
