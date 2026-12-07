@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.07.5",
+  "version": "2026.12.07.6",
   "mode": "global-light",
   "field": {
     "Lg": 520,
@@ -101,5 +101,21 @@
       "Inactive": "_Neutral",
       "Deleted": "_Neutral"
     }
+  },
+  "dataFilters": {
+    "componentKey": "e4954d4ca3b903960e192f0b7c335ebf7701ad0f",
+    "padding": 24,
+    "gap": 24,
+    "controlHeight": 36,
+    "searchWidth": 256,
+    "createPosition": "top-left",
+    "searchPosition": "bottom-right",
+    "templateFilters": [
+      "status",
+      "sale"
+    ],
+    "instanceFilters": [
+      "status"
+    ]
   }
 }

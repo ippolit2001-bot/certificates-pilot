@@ -6,7 +6,7 @@ const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;
 const icon=name=>`<span aria-hidden="true" class="icon" style="--icon:url('assets/icon-${name}.svg')"></span>`;
 let activeDrop=null,sequence=0;
 
-export function openSelectDrop(trigger,{label,options,multiple=false,onSelect}) {
+export function openSelectDrop(trigger,{label,options,multiple=false,minWidth=0,onSelect}) {
   const wasOpen=activeDrop?.trigger===trigger;
   activeDrop?.close(false);
   if(wasOpen)return;
@@ -17,7 +17,7 @@ export function openSelectDrop(trigger,{label,options,multiple=false,onSelect}) 
   trigger.setAttribute('aria-expanded','true');trigger.setAttribute('aria-controls',id);
   const search=drop.querySelector('input'),body=drop.querySelector('.select-drop-options'),summary=drop.querySelector('.select-drop-summary');
   const controller=new AbortController();let current=options,visible=[],index=-1;
-  const place=()=>{const r=trigger.getBoundingClientRect();drop.style.width=Math.min(r.width,innerWidth-32)+'px';const h=drop.offsetHeight;drop.style.left=Math.max(16,Math.min(r.left,innerWidth-drop.offsetWidth-16))+'px';drop.style.top=Math.max(16,Math.min(r.bottom+4+h<=innerHeight-16?r.bottom+4:r.top-h-4,innerHeight-h-16))+'px';};
+  const place=()=>{const r=trigger.getBoundingClientRect();drop.style.width=Math.min(Math.max(r.width,minWidth),innerWidth-32)+'px';const h=drop.offsetHeight;drop.style.left=Math.max(16,Math.min(r.left,innerWidth-drop.offsetWidth-16))+'px';drop.style.top=Math.max(16,Math.min(r.bottom+4+h<=innerHeight-16?r.bottom+4:r.top-h-4,innerHeight-h-16))+'px';};
   const close=(focus=true)=>{if(drop.matches(':popover-open'))drop.hidePopover();controller.abort();drop.remove();trigger.setAttribute('aria-expanded','false');if(activeDrop?.drop===drop)activeDrop=null;if(focus&&trigger.isConnected)trigger.focus();};
   const paint=()=>{
     visible=filterOptions(current,search.value);index=-1;trigger.removeAttribute('aria-activedescendant');
