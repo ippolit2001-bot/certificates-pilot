@@ -69,8 +69,9 @@ input[type=radio]:checked:disabled{border-color:var(--reactor-disabled);backgrou
 .data-table .hint,.availability,.availability-detail{font-size:14px;line-height:20px}
 .availability{gap:var(--reactor-spacing-spacing-element)}.availability-detail{margin-top:var(--reactor-spacing-spacing-element-sm)}
 .badge{font-size:12px;line-height:16px;padding:var(--reactor-spacing-spacing-element-sm) var(--reactor-spacing-spacing-element);gap:var(--reactor-spacing-spacing-element-sm)}
-.menu-popover{padding:var(--reactor-spacing-spacing-element-sm);box-shadow:0 8px 24px color-mix(in srgb,var(--reactor-shadow) 16%,transparent)}
-.menu-popover button{font-size:14px;line-height:20px;padding:var(--reactor-spacing-spacing-element) var(--reactor-spacing-spacing-control)}
+.menu-popover{width:256px;padding:var(--reactor-spacing-spacing-element) 0;box-shadow:0 8px 24px color-mix(in srgb,var(--reactor-shadow) 16%,transparent)}
+.menu-popover button{align-items:center;gap:var(--reactor-spacing-spacing-element);min-height:36px;font-size:14px;line-height:20px;padding:var(--reactor-spacing-spacing-element) var(--reactor-spacing-spacing-group)}
+.menu-popover button .icon{width:20px;height:20px;flex-shrink:0;color:inherit}
 .demo-strip{padding:var(--reactor-spacing-spacing-element) var(--reactor-spacing-spacing-control);margin-bottom:var(--reactor-spacing-spacing-group);gap:var(--reactor-spacing-spacing-element)}
 .history-list li{padding-left:var(--reactor-spacing-spacing-group);padding-bottom:var(--reactor-spacing-spacing-group)}.history-list small{font-size:14px;line-height:20px}
 .order-grid{gap:var(--reactor-spacing-spacing-group)}.stat-line{gap:var(--reactor-spacing-spacing-control);padding:var(--reactor-spacing-spacing-element) 0}
