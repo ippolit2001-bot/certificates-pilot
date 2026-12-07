@@ -334,6 +334,5 @@
 .editing-tabs-filler { flex: 1 0 0; min-width: 0; background: var(--reactor-background-disabled); box-shadow: inset 0 -1px var(--reactor-border); }
 .editing-panel > .tile { margin-top: 0; }
 .editing-panel > .error-summary { margin: 16px 0; }
-.editing-actions { display: flex; margin-top: 24px; }
 .topbar .ribbon-save.btn { height: 36px; min-height: 36px; padding: 7px 16px; border: 1px solid var(--reactor-control-button-normal-bg); background: var(--reactor-control-button-normal-bg); color: var(--reactor-foreground-inverse); }
 .topbar .ribbon-save.btn:hover { background: var(--reactor-accent-hover); border-color: var(--reactor-accent-hover); }
