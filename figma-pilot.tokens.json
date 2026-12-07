@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.07.4",
+  "version": "2026.12.07.5",
   "mode": "global-light",
   "field": {
     "Lg": 520,
@@ -74,5 +74,32 @@
     "optionHeight": 36,
     "optionPaddingInline": 16,
     "optionGap": 8
+  },
+  "table": {
+    "sourcePage": "6107:1938",
+    "rowMinHeight": 48,
+    "cellPaddingBlock": 8,
+    "cellPaddingInline": 16,
+    "headerFontSize": 14,
+    "headerLineHeight": 20,
+    "headerFontWeight": 400,
+    "headerBackgroundToken": "Reactor/background-disabled",
+    "actionIcon": "menu-horiz",
+    "actionIconSize": 20
+  },
+  "statusBadge": {
+    "componentKey": "20d30615228dd2f48ef8bc2cbbc918359a32d7ed",
+    "type": "Outline",
+    "height": 20,
+    "fontSize": 10,
+    "lineHeight": 12,
+    "letterSpacing": 0.5,
+    "padding": 4,
+    "radiusToken": "Reactor/Corner radius/radius-badge",
+    "templateStyles": {
+      "Active": "_Success",
+      "Inactive": "_Neutral",
+      "Deleted": "_Neutral"
+    }
   }
 }
