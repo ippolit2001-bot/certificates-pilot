@@ -1,7 +1,53 @@
 {
-  "version": "2026.12.07.2",
+  "version": "2026.12.07.3",
   "mode": "global-light",
-  "field": {"Lg": 520, "Md": 256, "Sm": 124, "Xs": 80, "height": 36},
-  "helper": {"componentKey": "3f0ca258f7cd7d9db3c2454d55a8bd8a522b6ba5", "fontFamily": "Open Sans", "fontSize": 12, "lineHeight": 16, "states": ["Normal", "Danger", "Warning"]},
-  "stepper": {"componentKey": "db8312fbdd73bda78dd203b76438cef162ab10ae", "orientation": "Horizontal", "stepHeight": 40, "stepRadius": 20, "markerSize": 24, "gap": 8, "states": ["Active", "Past", "Disabled"]}
+  "field": {
+    "Lg": 520,
+    "Md": 256,
+    "Sm": 124,
+    "Xs": 80,
+    "height": 36
+  },
+  "helper": {
+    "componentKey": "3f0ca258f7cd7d9db3c2454d55a8bd8a522b6ba5",
+    "fontFamily": "Open Sans",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "states": [
+      "Normal",
+      "Danger",
+      "Warning"
+    ]
+  },
+  "stepper": {
+    "componentKey": "db8312fbdd73bda78dd203b76438cef162ab10ae",
+    "orientation": "Horizontal",
+    "stepHeight": 40,
+    "stepRadius": 20,
+    "markerSize": 24,
+    "gap": 8,
+    "states": [
+      "Active",
+      "Past",
+      "Disabled"
+    ]
+  },
+  "alert": {
+    "componentKey": "ca86440adb1f271b265ce7d1a50cc20c4ecd3efc",
+    "styles": [
+      "Info",
+      "Warning",
+      "Danger",
+      "Success"
+    ],
+    "title": "Off",
+    "links": "Off",
+    "paddingBlock": 12,
+    "paddingInline": 16,
+    "gap": 16,
+    "iconSize": 20,
+    "fontSize": 14,
+    "lineHeight": 20,
+    "radiusToken": "Reactor/Corner radius/radius-tile"
+  }
 }

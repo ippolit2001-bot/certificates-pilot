@@ -109,3 +109,37 @@
   .input-pair input[type=text] { flex: 1 1 140px; min-width: 0; }
   .wizard-steps .step { min-width: 210px; }
 }
+
+/* Reactor Alert: Style / Title=Off / Links=Off, resolved in global-light. */
+.reactor-alert {
+  --alert-background: var(--reactor-semantic-info-light);
+  --alert-border: var(--reactor-semantic-info-semilight);
+  --alert-icon: var(--reactor-semantic-info);
+  display: flex; align-items: flex-start;
+  gap: var(--reactor-spacing-spacing-control);
+  padding: 12px var(--reactor-spacing-spacing-control);
+  border: 0; border-radius: var(--reactor-corner-radius-radius-tile);
+  background: var(--alert-background); box-shadow: inset 0 0 0 1px var(--alert-border);
+  color: var(--reactor-foreground);
+  font-family: 'Open Sans',sans-serif; font-size: var(--reactor-type-body-size);
+  font-weight: 400; line-height: var(--reactor-type-body-line); letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+.reactor-alert.warning {
+  --alert-background: var(--reactor-semantic-warning-light);
+  --alert-border: var(--reactor-semantic-warning-semilight);
+  --alert-icon: var(--reactor-semantic-warning);
+}
+.reactor-alert.danger {
+  --alert-background: var(--reactor-semantic-danger-light);
+  --alert-border: var(--reactor-semantic-danger-semilight);
+  --alert-icon: var(--reactor-semantic-danger);
+}
+.reactor-alert.success {
+  --alert-background: var(--reactor-semantic-success-light);
+  --alert-border: var(--reactor-semantic-success-semilight);
+  --alert-icon: var(--reactor-semantic-success);
+}
+.reactor-alert > .icon { width: 20px; height: 20px; flex: 0 0 20px; color: var(--alert-icon); }
+.reactor-alert-content { flex: 1 1 0; min-width: 0; }
+.reactor-alert.error-summary { margin-bottom: var(--reactor-spacing-spacing-group); }
