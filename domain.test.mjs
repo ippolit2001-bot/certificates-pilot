@@ -8,8 +8,8 @@ test('wizard rejects blank names, fractional nights and missing independent sele
 });
 test('inclusive date ranges overlap at shared boundary; out-of-range exception only warns',()=>{
  assert.equal(overlaps([{start:'2026-12-03',end:'2026-12-10'},{start:'2026-12-10',end:''}]),true);
- const t=valid();t.exclusions=[{start:'2027-01-01',end:'2027-01-02'}];t.stay=[{start:'2026-12-03',end:'2026-12-31'}];assert.deepEqual(validateStep(t,1),{});
- t.stay.push({start:'2026-12-31',end:''});assert.ok(validateStep(t,1).stay);
+ const t=valid();t.exclusions=[{start:'2027-01-01',end:'2027-01-02'}];t.stay=[{start:'2026-12-03',end:'2026-12-31'}];assert.deepEqual(validateStep(t,1,{today:'2026-12-03'}),{});
+ t.stay.push({start:'2026-12-31',end:''});assert.ok(validateStep(t,1,{today:'2026-12-03'}).stay);
 });
 test('price boundaries, cap currency and clearing a saved disabled cap',()=>{
  const t=valid();t.price='0,01';assert.deepEqual(validateStep(t,2),{});t.price='10000000000';assert.ok(validateStep(t,2).price);
@@ -33,7 +33,7 @@ test('payment issues the order snapshot even if template price and nights were e
  const t={...valid(),price:20000,nights:3,stock:5,instances:[{id:'D1',status:'Draft'}],orders:[{id:'O2',paid:false,qty:1,instanceId:'D1',conditions:{price:10000,nights:1,currency:'RUB',name:'Исходные условия'}}]};
  const paid=payOrder(t,'O2');assert.equal(paid.instances[0].conditions.price,10000);assert.equal(paid.instances[0].conditions.nights,1);assert.equal(paid.price,20000);
 });
-test('a finite period with an empty end does not silently become unlimited',()=>{const t=valid();t.stay=[{start:'2026-12-03',end:'',openEnd:false}];assert.ok(validateStep(t,1).stay);});
+test('a finite period with an empty end does not silently become unlimited',()=>{const t=valid();t.stay=[{start:'2026-12-03',end:'',openEnd:false}];assert.ok(validateStep(t,1,{today:'2026-12-03'}).stay);});
 test('editing preserves old stay starts but rejects a newly entered past start',()=>{const t=valid();t.stay=[{start:'2026-11-01',end:''}];assert.ok(validateStep(t,1,{editing:true,today:'2026-12-03'}).stay);assert.deepEqual(validateStep(t,1,{editing:true,today:'2026-12-03',originalStay:[{start:'2026-11-01',end:''}]}),{});});
 test('saving other fields does not overwrite sales and orders received during editing',()=>{const d=valid(),current=valid();d.id=current.id='t';d.stock=5;current.stock=1;current.instances=[{id:'paid',status:'Active'}];current.orders=[{id:'paid-order',paid:true}];const saved=saveTemplate(d,current);assert.equal(saved.stock,1);assert.deepEqual(saved.instances,current.instances);assert.deepEqual(saved.orders,current.orders);d.stock=8;d.stockTouched=true;assert.equal(saveTemplate(d,current).stock,8);});
 test('deleted templates cannot be reactivated or overwritten by an old editing draft',()=>{const t={...valid(),status:'Deleted'};assert.throws(()=>setActive(t,true));assert.throws(()=>saveTemplate(valid(),t));});
