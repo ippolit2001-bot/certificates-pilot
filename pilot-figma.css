@@ -1,0 +1,111 @@
+/* Certificates pilot: Field, Stepper and Helper from the current Figma layouts. */
+:root {
+  --reactor-field-lg: 520px;
+  --reactor-field-md: 256px;
+  --reactor-field-sm: 124px;
+  --reactor-field-xs: 80px;
+  --reactor-helper-size: 12px;
+  --reactor-helper-line: 16px;
+  --reactor-step-height: 40px;
+  --reactor-step-radius: 20px;
+  --reactor-step-marker: 24px;
+}
+
+.field-content > input[type=text],
+.field-content > select,
+.scope-picker {
+  width: var(--reactor-field-lg);
+  max-width: 100%;
+}
+.scope-picker .select-trigger { width: 100%; }
+.field-content .type-field { width: min(var(--reactor-field-lg),100%) !important; }
+.field-content .nights-field { width: min(var(--reactor-field-sm),100%) !important; }
+.field-content input[data-bind=duration] { width: min(var(--reactor-field-sm),100%); }
+.field-content select[data-bind=unit],
+.field-content input[data-bind=stock],
+.modal-field input[type=text],
+#translation-language { width: var(--reactor-field-md); max-width: 100%; }
+#translation-template,#translation-name { width: var(--reactor-field-lg); max-width: 100%; }
+.input-pair { display: flex; align-items: center; gap: var(--reactor-spacing-spacing-element); flex-wrap: wrap; }
+.input-pair input[type=text] { flex: 0 1 var(--reactor-field-md); width: var(--reactor-field-md); max-width: 100%; }
+.input-pair select,
+.input-pair .currency-label { flex: 0 0 var(--reactor-field-sm); width: var(--reactor-field-sm); max-width: 100%; min-width: 0; }
+.input-pair .currency-label {
+  display: flex; align-items: center; justify-content: flex-start;
+  height: var(--reactor-control-field-height); padding: 7px 8px;
+  background: var(--reactor-background-disabled); color: var(--reactor-foreground);
+  border: 1px solid var(--reactor-border); border-radius: var(--reactor-corner-radius-radius-field);
+}
+.range {
+  grid-template-columns: minmax(0,var(--reactor-field-md)) 16px minmax(0,var(--reactor-field-md)) 24px;
+  gap: var(--reactor-spacing-spacing-element);
+}
+.range input[type=date] { width: 100%; max-width: var(--reactor-field-md); }
+.blank-layout .field-content > select { width: var(--reactor-field-md); max-width: 100%; }
+.blank-layout .field-content input[type=number],
+.blank-layout .field-content input[type=color] { width: var(--reactor-field-xs); max-width: 100%; }
+
+.reactor-helper,
+.modal-body .reactor-helper,
+.data-table .reactor-helper,
+.error {
+  font-family: 'Open Sans',sans-serif;
+  font-size: var(--reactor-helper-size); font-weight: 400;
+  line-height: var(--reactor-helper-line); letter-spacing: normal;
+  color: var(--reactor-semantic-neutral);
+  overflow-wrap: anywhere;
+}
+.reactor-helper { margin-top: var(--reactor-spacing-spacing-element); }
+.reactor-helper.error,.error { color: var(--reactor-semantic-danger); }
+.reactor-helper[data-helper-type=Warning] { color: var(--reactor-semantic-warning); }
+.reactor-helper:empty,.error:empty { display: none; }
+
+.wizard-steps {
+  display: flex; gap: var(--reactor-spacing-spacing-element);
+  margin-bottom: var(--reactor-spacing-spacing-block);
+  overflow-x: auto;
+}
+.wizard-steps .step {
+  display: flex; align-items: center; justify-content: flex-start;
+  flex: 1 1 0; min-width: 0; gap: 12px;
+  height: var(--reactor-step-height); min-height: var(--reactor-step-height);
+  padding: 7px 11px 7px 7px;
+  border: 1px solid var(--reactor-border-input); border-radius: var(--reactor-step-radius);
+  background: transparent; color: var(--reactor-foreground);
+  font-size: 14px; font-weight: 400; line-height: 20px; letter-spacing: normal;
+}
+.wizard-steps .step-number {
+  display: grid; place-items: center; flex: 0 0 var(--reactor-step-marker);
+  width: var(--reactor-step-marker); height: var(--reactor-step-marker);
+  border: 0; border-radius: 50%; font-size: 12px; font-weight: 400; line-height: 16px;
+}
+.wizard-steps .step > span:last-child { white-space: nowrap; }
+.wizard-steps .step.active {
+  background: var(--reactor-accent); border-color: var(--reactor-accent); color: var(--reactor-foreground-inverse);
+}
+.wizard-steps .step.active .step-number {
+  background: var(--reactor-foreground-inverse); color: var(--reactor-accent);
+}
+.wizard-steps .step.complete {
+  background: var(--reactor-background-secondary); border-color: var(--reactor-border-input); color: var(--reactor-accent);
+}
+.wizard-steps .step.complete .step-number {
+  background: var(--reactor-accent); color: var(--reactor-foreground-inverse);
+}
+.wizard-steps .step:disabled {
+  background: transparent; border-color: var(--reactor-disabled); color: var(--reactor-disabled); opacity: 1;
+}
+.wizard-steps .step:disabled .step-number {
+  background: var(--reactor-disabled); color: var(--reactor-foreground-inverse);
+}
+.wizard-steps .step:focus-visible { outline: 2px solid var(--reactor-accent-focus); outline-offset: 2px; }
+
+@media(max-width:1400px) {
+  .wizard-steps .step { flex: 0 0 auto; min-width: 200px; }
+}
+@media(max-width:650px) {
+  .range { grid-template-columns: minmax(0,1fr) 12px minmax(0,1fr) 24px; gap: 4px; }
+  .blank-layout .field-content > select { width: min(var(--reactor-field-md),100%); }
+  .input-pair input[type=text] { flex: 1 1 140px; min-width: 0; }
+  .wizard-steps .step { min-width: 210px; }
+}
