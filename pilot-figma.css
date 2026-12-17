@@ -336,3 +336,39 @@
 .editing-panel > .error-summary { margin: 16px 0; }
 .topbar .ribbon-save.btn { height: 36px; min-height: 36px; padding: 7px 16px; border: 1px solid var(--reactor-control-button-normal-bg); background: var(--reactor-control-button-normal-bg); color: var(--reactor-foreground-inverse); }
 .topbar .ribbon-save.btn:hover { background: var(--reactor-accent-hover); border-color: var(--reactor-accent-hover); }
+
+/* Creation flow, Reactor global-light */
+.tile.creation-empty {
+  display:flex; flex-direction:column; align-items:center;
+  gap:var(--reactor-spacing-spacing-element); padding:48px 24px;
+}
+.tile.creation-empty .icon { width:120px; height:120px; color:var(--reactor-accent-focus); }
+.tile.creation-empty > h2 { margin:8px 0 0; font-size:24px; line-height:32px; }
+.tile.creation-empty > p { margin:0; color:var(--reactor-foreground); }
+.creation-wizard .req { display:none; }
+.creation-wizard .form-row:has(.check-line[data-component]) .check-line { min-height:20px; }
+.creation-wizard .check-line[data-component] input { flex:0 0 20px; width:20px; height:20px; }
+.creation-wizard .wizard-footer .btn.primary:disabled {
+  color:var(--reactor-background-tile,white); background:var(--reactor-disabled);
+  border-color:var(--reactor-disabled); cursor:default;
+}
+.creation-wizard .blank-preview:empty { display:none; }
+.creation-wizard .blank-paper { container-type:inline-size; }
+.creation-wizard .blank-details {
+  position:absolute; left:9%; right:9%; top:59%; height:9.5%;
+  background:linear-gradient(115deg,#04347a,#001d4f); color:white;
+  font:2cqw/1.2 'Open Sans',sans-serif;
+}
+.creation-wizard .blank-details > div {
+  display:flex; align-items:end; justify-content:space-between; height:50%;
+  border-bottom:1px solid #ffffff50; padding:0 1% 1%; text-transform:uppercase;
+}
+.creation-wizard .blank-details span { text-transform:none; max-width:48%; overflow:hidden; }
+.creation-wizard .blank-details:not(.sample) { background:transparent; }
+.creation-wizard .wizard-steps .step { flex:1 0 auto; min-width:max-content; }
+@media (min-width:1200px) and (max-width:1340px) {
+  .creation-wizard .wizard-steps .step { gap:8px; padding-inline:7px; }
+}
+@media (max-width:1240px) {
+  .creation-wizard .wizard-steps { flex-wrap:wrap; }
+}
