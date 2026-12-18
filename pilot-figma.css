@@ -249,7 +249,7 @@
 .reactor-table .table-action .icon { width: 20px; height: 20px; }
 .reactor-table .row-menu summary::before { content: none; }
 .reactor-table .row-menu .menu-popover { top: 40px; text-align: left; }
-.badge.rounded-outline {
+.badge.rounded-outline, .editing-status .badge.rounded-fill {
   display: inline-flex; align-items: center; flex-shrink: 0; white-space: nowrap;
   height: 20px; padding: 4px; gap: 4px; border: 0;
   border-radius: var(--reactor-corner-radius-radius-badge);
@@ -475,7 +475,7 @@
   .templates-table .cell-actions { position:static; }
 }
 
-.topbar .ribbon-save.btn:disabled {
+.editing-save.btn:disabled, .topbar .ribbon-save.btn:disabled {
   background:var(--reactor-background-disabled);
   border-color:var(--reactor-border);
   color:var(--reactor-disabled);
@@ -484,3 +484,10 @@
 .content:has(.editing-tabs) .page-heading h1 { overflow-wrap:anywhere; }
 .editing-panel [data-action="edit-stock"] { margin-inline-start:8px; }
 .editing-panel input[data-bind="stock"] { width:124px; }
+
+.editing-status { display:flex; margin-bottom:24px; }
+.editing-status .badge.rounded-fill {
+  background:var(--reactor-semantic-neutral); color:var(--reactor-foreground-inverse); box-shadow:none;
+}
+.editing-status .badge.rounded-fill.success { background:var(--reactor-semantic-success); }
+.editing-panel .editing-save { display:flex; margin-top:24px; }
