@@ -437,3 +437,40 @@
   .creation-shell .topbar { gap:8px; padding:0 12px; }
   .creation-shell .topbar small { padding-left:8px; font-size:12px; }
 }
+
+/* Template list, Figma 562:3975 */
+.table-wrap:has(.templates-table) { overflow:auto; }
+.table-wrap:has(.templates-table .row-menu[open]) { overflow:auto; padding-bottom:204px; }
+.reactor-table.templates-table { min-width:1180px; }
+.templates-table :is(th,td) { padding:8px 12px; }
+.templates-table .name-cell { min-width:160px; max-width:260px; }
+.templates-table .name-cell button { white-space:normal; overflow-wrap:anywhere; text-align:left; }
+.templates-table .sale-period { display:block; white-space:nowrap; }
+.templates-table td:nth-child(5) button { color:var(--reactor-foreground); font-weight:400; text-align:left; }
+.templates-table td:nth-child(5) button:hover { color:var(--reactor-accent); text-decoration:underline; }
+.templates-table .scope-count {
+  display:inline-flex; min-width:24px; height:20px; align-items:center; justify-content:center;
+  padding:0 6px; border-radius:8px; color:var(--reactor-foreground-inverse);
+  background:var(--reactor-semantic-info,#2196f3); font:700 10px/12px 'Open Sans',sans-serif; text-transform:uppercase;
+}
+.templates-table .scope-count.none { background:var(--reactor-semantic-neutral); }
+.templates-table .cell-actions { position:sticky; right:0; z-index:1; }
+.templates-table .cell-actions:has(details[open]) { z-index:4; }
+@media(min-width:1750px) {
+  .templates-table :is(th,td) { padding-inline:24px; }
+  .templates-table .name-cell { width:16%; }
+}
+.templates-table td:is(:nth-child(2),:nth-child(3),:nth-child(4)) { white-space:nowrap; }
+.templates-table td:nth-child(5) button { min-width:106px; }
+@media (max-width:1510px) {
+  .reactor-table.templates-table { min-width:920px; }
+  .templates-table :is(th,td) { padding-inline:6px; font-size:13px; line-height:18px; }
+  .templates-table .name-cell { min-width:100px; }
+  .templates-table .cell-actions { width:76px; }
+  .templates-table .sale-period { white-space:normal; min-width:102px; }
+  .templates-table td:nth-child(5) button { min-width:74px; }
+  .templates-table .text-link { font-size:inherit; }
+}
+@media (max-width:1250px) {
+  .templates-table .cell-actions { position:static; }
+}
