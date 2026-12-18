@@ -474,3 +474,13 @@
 @media (max-width:1250px) {
   .templates-table .cell-actions { position:static; }
 }
+
+.topbar .ribbon-save.btn:disabled {
+  background:var(--reactor-background-disabled);
+  border-color:var(--reactor-border);
+  color:var(--reactor-disabled);
+  cursor:default;
+}
+.content:has(.editing-tabs) .page-heading h1 { overflow-wrap:anywhere; }
+.editing-panel [data-action="edit-stock"] { margin-inline-start:8px; }
+.editing-panel input[data-bind="stock"] { width:124px; }
